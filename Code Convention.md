@@ -41,7 +41,7 @@
 5. 컴포넌트의 경우 Button, Select 등 태그의 이름을 컴포넌트의 이름으로 사용할 경우 가장 마지막에 작성한다.
     ```
     function Container() => {};
-    const formInput = () => {};
+    const FormInput = () => {};
     ```
 
 ### Variable
