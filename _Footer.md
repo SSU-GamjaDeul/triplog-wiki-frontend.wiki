@@ -1,0 +1,1 @@
+© 2025. 감자들 All rights reserved.
