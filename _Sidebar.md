@@ -1,15 +1,9 @@
 ## Home
-<details>
-    <summary><a href="https://github.com/freeadobby/unsolved-docs/wiki">Home</a></summary>
-</details>
+### [Home][link-home]
+
+[link-home]: https://github.com/freeadobby/unsolved-docs/wiki
 
 ## Convention and Standard
-### [Backend Service][wiki-restapis-backend_service]
+### [Code and Project][link-cas-cap]
 
-<details>
-    <summary><a href="https://github.com/SSU-GamjaDeul/triplog-wiki-frontend/wiki/Code-Convention">Code and Project Convention</a></summary>
-</details>
-
-
-
-[wiki-convention_and_standard]:https://github.com/SSU-GamjaDeul/triplog-wiki-frontend/wiki/Code-Convention
+[link-cas-cap]: https://github.com/SSU-GamjaDeul/triplog-wiki-frontend/wiki/Code-Convention
