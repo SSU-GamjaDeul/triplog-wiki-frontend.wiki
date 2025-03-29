@@ -1,7 +1,7 @@
 ## Home
 ### [Home][link-home]
 
-[link-home]: https://github.com/freeadobby/unsolved-docs/wiki
+[link-home]: https://github.com/SSU-GamjaDeul/triplog-wiki-frontend/wiki
 
 ## Convention and Standard
 ### [Code and Project][link-cas-cap]
