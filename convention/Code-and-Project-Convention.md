@@ -75,6 +75,10 @@
     /src/app/page.module.css
     ```
 
+### Id, Class in CSS
+1. Kebab Case를 따른다.
+2. React의 모듈형 스타일시트의 경우 Camel Case를 따른다.
+
 ## Next.js
 1. App 라우터와 src 디렉토리를 사용한다.
 2. 아래에 지정된 디렉토리 구조를 따른다.
@@ -82,6 +86,7 @@
 4. 서버 컴포넌트의 사용을 지향한다.
 5. import 경로는 아래에 지정된 Path Alias의 사용을 지향한다.
 6. 컴포넌트의 상태는 해당 컴포넌트에서 관리한다.
+7. 검증되지 않은 추가 라이브러리 사용은 금지한다.
 
 ## Default Project Directory Structure
 ```
